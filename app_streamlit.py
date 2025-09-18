@@ -7,7 +7,7 @@ st.set_page_config(
 	page_icon = "☕"
 )
 
-model = joblib.load("model_klasifikasi_kopi.joblib")
+model = joblib.load("model_klasifikasi_kualitas_kopi.joblib")
 
 st.title("Klasifikasi kualitas Kopi")
 st.markdown("Klasifikasi kualitas kopi berdasarkan fitur Kadar Kafein, Tingkat Keasaman dan Jenis Proses")
@@ -25,4 +25,5 @@ if st.button("Prediksi", type="primary"):
 
 
 st.divider()
+
 st.caption("Dibuat dengan ☕ oleh **Refan Dian Prananda**")
